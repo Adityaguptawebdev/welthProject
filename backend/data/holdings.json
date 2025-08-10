@@ -1,0 +1,59 @@
+{
+  "holdings": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "quantity": 100,
+      "avgPrice": 150.00,
+      "currentPrice": 175.50,
+      "marketValue": 17550.00,
+      "gainLoss": 2550.00,
+      "gainLossPercent": 17.00,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "quantity": 50,
+      "avgPrice": 280.00,
+      "currentPrice": 320.75,
+      "marketValue": 16037.50,
+      "gainLoss": 2037.50,
+      "gainLossPercent": 14.55,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "quantity": 75,
+      "avgPrice": 160.00,
+      "currentPrice": 165.25,
+      "marketValue": 12393.75,
+      "gainLoss": 393.75,
+      "gainLossPercent": 3.28,
+      "sector": "Healthcare"
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "quantity": 60,
+      "avgPrice": 140.00,
+      "currentPrice": 155.80,
+      "marketValue": 9348.00,
+      "gainLoss": 948.00,
+      "gainLossPercent": 11.29,
+      "sector": "Financial"
+    },
+    {
+      "symbol": "PG",
+      "name": "Procter & Gamble Co.",
+      "quantity": 80,
+      "avgPrice": 130.00,
+      "currentPrice": 145.20,
+      "marketValue": 11616.00,
+      "gainLoss": 1216.00,
+      "gainLossPercent": 11.69,
+      "sector": "Consumer Staples"
+    }
+  ]
+} 
